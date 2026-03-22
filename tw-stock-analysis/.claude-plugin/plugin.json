@@ -1,0 +1,15 @@
+{
+  "name": "tw-stock-analysis",
+  "version": "0.1.0",
+  "description": "台灣股市分析插件 — ETF 追蹤、技術分析、期貨策略。搭配 TWSEMCPServer 使用，提供台股特有的分析能力。",
+  "skills": [
+    "skills/tw-etf-tracker",
+    "skills/tw-technical-analysis",
+    "skills/tw-futures-strategy"
+  ],
+  "commands": [
+    "commands/tw-etf.md",
+    "commands/tw-futures.md",
+    "commands/tw-comps.md"
+  ]
+}

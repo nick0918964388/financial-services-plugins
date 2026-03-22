@@ -43,6 +43,14 @@
     "egnyte": {
       "type": "http",
       "url": "https://mcp-server.egnyte.com/mcp"
+    },
+    "twse": {
+      "transport": "streamable_http",
+      "url": "https://TW-Stock-MCP-Server.fastmcp.app/mcp"
+    },
+    "casual-market": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/sacahan/CasualMarket", "casual-market-mcp"]
     }
   }
 }
